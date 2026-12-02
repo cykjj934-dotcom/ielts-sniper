@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #f8fafc;
+  --bg-surface: #ffffff;
+  --text-primary: #0f172a;
+  --text-muted: #64748b;
+  --accent-cobalt: #2563eb;
+  --accent-crimson: #dc2626;
+  --accent-emerald: #059669;
+  --accent-amber: #d97706;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", "Noto Sans SC", "Inter", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Smooth transition for X-Ray [只看主干 SVO] collapsible modifier brackets */
+.xray-modifier {
+  display: inline-flex;
+  align-items: baseline;
+  transition: max-width 240ms cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 200ms ease,
+    margin 200ms ease,
+    padding 200ms ease,
+    transform 200ms ease;
+  overflow: hidden;
+  max-width: 1200px;
+  opacity: 1;
+}
+
+.xray-modifier-collapsed {
+  max-width: 0px !important;
+  opacity: 0 !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  pointer-events: none;
+}
+
+/* 4-Second speed recognition pace bar */
+@keyframes paceCountdown {
+  from {
+    width: 100%;
+    background-color: #2563eb;
+  }
+  75% {
+    background-color: #2563eb;
+  }
+  to {
+    width: 0%;
+    background-color: #d97706;
+  }
+}
+
+.pace-bar-4s {
+  animation: paceCountdown 4s linear forwards;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

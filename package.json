@@ -1,0 +1,38 @@
+{
+  "name": "ielts-sniper",
+  "version": "2.0.0",
+  "private": true,
+  "description": "IELTS-Sniper V2: 雅思脱产冲刺自适应数字孪生系统 (词义三技能FSRS · wink-nlp语法BKT · 三阶语境迁移 · 精听AB切片)",
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1 -p 3000",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1 -p 3000",
+    "typecheck": "tsc --noEmit",
+    "verify": "node scripts/verify-v2.mjs"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "lucide-react": "^1.85.0",
+    "next": "^15.5.29",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tesseract.js": "^7.0.0",
+    "ts-fsrs": "^6.0.1",
+    "wink-eng-lite-web-model": "^1.8.0",
+    "wink-nlp": "^2.4.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.8.3"
+  },
+  "allowScripts": {
+    "better-sqlite3@13.2.0": true
+  }
+}

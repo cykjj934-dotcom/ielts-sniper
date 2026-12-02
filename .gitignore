@@ -1,0 +1,16 @@
+node_modules/
+.next/
+coverage/
+*.tsbuildinfo
+*.log
+.env*
+!.env.example
+/data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+/public/atlas/
+/public/sfx/
+.DS_Store
+._*
